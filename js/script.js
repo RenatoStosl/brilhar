@@ -61,6 +61,15 @@
     if (e.key === 'Escape') closeMenu();
   });
 
+  /* ---------- Voltar ao topo ---------- */
+  document.querySelectorAll('.to-top').forEach((link) => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      closeMenu();
+    });
+  });
+
   /* ---------- Reveal no scroll ---------- */
   const revealEls = document.querySelectorAll('[data-reveal]');
 

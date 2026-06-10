@@ -590,11 +590,14 @@ h1,h2,h3{ font-family:var(--fonte-titulo); font-weight:600; line-height:1.05; le
   .nav.open{ transform:translateX(0); }
   .site-header.menu-open .brand{ opacity:0; pointer-events:none; }
   .nav-link{ color:var(--tinta); font-size:1.15rem; padding:.7em .6em; border-bottom:1px solid var(--creme-2); border-radius:0; }
+  .site-header.scrolled .nav-link{ color:var(--tinta); }
   .nav-link::after{ display:none; }
   .nav-cta{ margin-top:14px; }
   .nav-toggle{ display:flex; z-index:101; }
   .nav-toggle[aria-expanded="true"]{ background:var(--creme-2); }
   .nav-toggle[aria-expanded="true"] span{ background:var(--tinta); }
+  .site-header.scrolled .nav-toggle[aria-expanded="true"]{ background:var(--creme-2); }
+  .site-header.scrolled .nav-toggle[aria-expanded="true"] span{ background:var(--tinta); }
   .pilares{ grid-template-columns:1fr; }
 }
 
